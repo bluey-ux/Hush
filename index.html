@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <title>Hush — Say it without saying who you are</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Hush home"><span class="brand-mark">h</span><span>hush<span class="brand-dot">.</span></span></a>
+      <p class="side-label">YOUR SPACE</p>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="feed"><span>⌂</span> Discover</button>
+        <button class="nav-item" data-page="messages"><span>✉</span> Messages <i class="unread-dot"></i></button>
+        <button class="nav-item" data-page="create"><span>＋</span> Create a post</button>
+        <button class="nav-item" data-page="contacts"><span>♡</span> Saved people</button>
+        <button class="nav-item" data-page="profile"><span>◉</span> My profile</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-card"><span class="privacy-icon">◈</span><strong>Your identity, your choice.</strong><p>Choose how visible your anonymous identity is in every conversation.</p></div>
+        <button class="user-mini" data-page="profile"><span class="avatar">Y</span><span><b>Your space</b><small>Demo profile</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">h</span> hush<span class="brand-dot">.</span></div>
+        <div class="topbar-note"><span class="live-dot"></span> A little corner of the internet to be real.</div>
+        <button class="top-avatar" data-page="profile">Y</button>
+      </header>
+
+      <section class="page active" id="page-feed">
+        <div class="page-heading">
+          <div><p class="eyebrow">A COMMUNITY WITHOUT THE LABELS</p><h1>Some things are easier<br> <em>when nobody knows.</em></h1><p class="subheading">Real stories. Honest thoughts. No names attached.</p></div>
+          <button class="primary-btn" data-page="create">＋ Share something</button>
+        </div>
+        <div class="discover-controls">
+          <label class="search-box" aria-label="Search posts"><span>⌕</span><input id="feed-search" type="search" placeholder="Search stories, thoughts, or topics…"></label>
+          <div class="feed-tools"><div class="tabs" role="group" aria-label="Sort posts"><button class="tab active" data-sort="for-you">For you</button><button class="tab" data-sort="latest">Latest</button><button class="tab" data-sort="discussed">Most discussed</button></div><span class="feed-count" id="feed-count">A few voices from the community</span></div>
+          <div class="category-row" aria-label="Filter by category"><button class="category-chip active" data-category="all">All posts</button><button class="category-chip" data-category="confession">Confessions</button><button class="category-chip" data-category="personal story">Personal stories</button><button class="category-chip" data-category="random thought">Random thoughts</button><button class="category-chip" data-category="question">Questions</button></div>
+        </div>
+        <div class="feed-layout">
+          <div class="posts" id="posts">
+            <article class="post-card"><div class="post-meta"><span class="post-avatar lavender">☁</span><div><b>CloudedMind</b><small>2 hours ago · Personal story</small></div><button class="more-btn">···</button></div><p class="post-text">Sometimes I wish people understood that being quiet doesn't mean I have nothing to say. I'm just still figuring out who feels safe enough to hear it.</p><div class="post-actions"><button class="react-btn">♡ <span>24</span></button><button class="comment-toggle">▢ <span>8 comments</span></button><button class="share-btn">↗ Share</button></div><div class="comments"><div class="comment"><b>LittleComet</b><span>I relate to this more than you know.</span></div><div class="comment"><b>NightOwl</b><span>Take your time. The right people will listen.</span></div><form class="comment-form"><input placeholder="Add an anonymous comment…" maxlength="240"><button>Send</button></form></div></article>
+            <article class="post-card"><div class="post-meta"><span class="post-avatar peach">✳</span><div><b>AlmostThere</b><small>5 hours ago · Confession</small></div><button class="more-btn">···</button></div><p class="post-text">I got good news today and had nobody to tell immediately. So I'm telling this little corner instead. Whatever you're waiting for, I hope you get your moment too. 🌱</p><div class="post-actions"><button class="react-btn">♡ <span>61</span></button><button class="comment-toggle">▢ <span>13 comments</span></button><button class="share-btn">↗ Share</button></div><div class="comments"><div class="comment"><b>SoftEcho</b><span>Congratulations, stranger! 🎉</span></div><form class="comment-form"><input placeholder="Add an anonymous comment…" maxlength="240"><button>Send</button></form></div></article>
+            <article class="post-card"><div class="post-meta"><span class="post-avatar mint">✦</span><div><b>UnsentWords</b><small>Yesterday · Random thought</small></div><button class="more-btn">···</button></div><p class="post-text">What's one small thing that made your week better? Mine was a stranger being kind for absolutely no reason.</p><div class="post-actions"><button class="react-btn">♡ <span>17</span></button><button class="comment-toggle">▢ <span>5 comments</span></button><button class="share-btn">↗ Share</button></div><div class="comments"><form class="comment-form"><input placeholder="Add an anonymous comment…" maxlength="240"><button>Send</button></form></div></article>
+          </div>
+          <aside class="right-rail"><div class="rail-card welcome-card"><span class="sparkle">✦</span><p class="eyebrow">A NOTE FROM HUSH</p><h3>Be honest.<br>Be kind.</h3><p>This is a space for people, not perfect profiles. Treat every story with care.</p></div><div class="rail-card"><h3>Community reminders</h3><ul><li>Don't share someone's private information.</li><li>Disagree without attacking.</li><li>Report content that makes this space unsafe.</li></ul></div></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-messages">
+        <div class="section-title"><p class="eyebrow">PRIVATE CONVERSATIONS</p><h1>Your messages</h1><p class="subheading">Get to know someone without needing to know their name.</p></div>
+        <div class="empty-panel"><div class="empty-art">✉</div><h2>Your quiet inbox</h2><p>When someone starts an anonymous conversation with you, it'll show up here.</p><button class="primary-btn" data-page="profile">Set up your profile</button></div>
+      </section>
+
+      <section class="page" id="page-create">
+        <div class="section-title"><p class="eyebrow">LET IT OUT</p><h1>Put it into words.</h1><p class="subheading">Share a thought, a story, or something you've never said out loud.</p></div>
+        <form class="composer" id="post-form"><label for="post-category">WHAT KIND OF POST IS IT?</label><select id="post-category"><option>Personal story</option><option>Confession</option><option>Random thought</option><option>Question</option></select><label for="post-content">YOUR WORDS</label><textarea id="post-content" maxlength="1000" placeholder="Start wherever you need to…" required></textarea><div class="composer-foot"><span id="char-count">0 / 1000</span><button class="primary-btn" type="submit">Publish anonymously ↗</button></div><p class="form-note">Your public anonymous username will be shown. Your real identity won't.</p></form>
+      </section>
+
+      <section class="page" id="page-contacts">
+        <div class="section-title"><p class="eyebrow">PEOPLE YOU WANT TO REMEMBER</p><h1>Saved people</h1><p class="subheading">Your private nicknames for anonymous connections.</p></div>
+        <div class="empty-panel"><div class="empty-art">♡</div><h2>No saved people yet</h2><p>When you meet someone in a conversation, save their anonymous identity and give them a nickname only you can see.</p></div>
+      </section>
+
+      <section class="page" id="page-profile">
+        <div class="section-title"><p class="eyebrow">YOUR ANONYMOUS CORNER</p><h1>Your profile</h1><p class="subheading">Choose how the community sees you.</p></div>
+        <div class="profile-card"><div class="profile-avatar">Y</div><div><span class="eyebrow">DEMO ACCOUNT</span><h2>Your username</h2><p class="subheading">Your real identity is not displayed to other users.</p></div></div>
+        <div class="settings-card"><h3>Anonymous identity preference</h3><p>Choose whether people see the same anonymous username in every conversation or a different one in each chat.</p><label class="choice"><input type="radio" name="identity" value="consistent" checked><span><b>Consistent identity</b><small>One username across all conversations. Easier for people to recognise and save you.</small></span></label><label class="choice"><input type="radio" name="identity" value="per-chat"><span><b>Different identity per conversation</b><small>A separate anonymous name in each chat. Conversations are less easily linked by other users.</small></span></label><p class="form-note" id="identity-status">Demo preference saved on this device only.</p></div>
+      </section>
+      <footer class="footer">Hush is a work in progress · Built for honest conversations, with care.</footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button class="active" data-page="feed">⌂<small>Discover</small></button><button data-page="messages">✉<small>Messages</small></button><button data-page="create">＋<small>Create</small></button><button data-page="contacts">♡<small>Saved</small></button><button data-page="profile">◉<small>Profile</small></button></nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
